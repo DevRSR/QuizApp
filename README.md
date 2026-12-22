@@ -7,3 +7,8 @@ Open the project folder in a local web server (for example, VS Code Live Server)
 ## With more time
 
 Add an end-of-quiz review showing each question, your answer, and the correct answer.
+
+## Project snapshots
+![QuizApp landing page](snapshots/Screenshot_20261115-223344.png)
+![QuizApp question page](snapshots/Screenshot_20261115-223351.png)
+![QuizApp result page](snapshots/Screenshot_20261115-223527.png)
